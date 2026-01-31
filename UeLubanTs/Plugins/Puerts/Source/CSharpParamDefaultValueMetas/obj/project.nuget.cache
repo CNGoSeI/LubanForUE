@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "U2eE33q1Yag=",
+  "success": true,
+  "projectFilePath": "H:\\UnrealBack\\LubanForUE\\UeLubanTs\\Plugins\\Puerts\\Source\\CSharpParamDefaultValueMetas\\CSharpParamDefaultValueMetas.ubtplugin.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\GoSeI\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,20 @@
+﻿{
+    "compilerOptions": {
+      "target": "esnext",
+      "module": "commonjs",
+      "experimentalDecorators": true,
+      "jsx": "react",
+      "sourceMap": true,
+      "typeRoots": [
+        "Typing",
+        "./node_modules/@types"
+      ],
+      "outDir": "Content/JavaScript",
+      "noFallthroughCasesInSwitch": true,   /* 检查switch语句的case穿透 */
+      "noImplicitOverride": false,   /* 强制重写方法使用override修饰符 */
+     // "sourceRoot":"TypeScript/"
+    },
+    "include": [
+      "TypeScript/**/*"
+    ],
+  }
