@@ -1,0 +1,156 @@
+/OutPack
+/UeLubanTs/Content/JavaScript/*
+# ===============================================
+# Unreal Engine 项目 Git 忽略规则
+# 适用于 UE4/UE5 项目
+# ===============================================
+
+# ========== 引擎生成文件 ==========
+# 编译生成的二进制文件
+Binaries/
+DerivedDataCache/
+Intermediate/
+Build/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# ========== 项目生成文件 ==========
+# 项目特定的中间文件
+*.proj
+*.uproject
+*.uprojectdirs
+Saved/
+*.opensdf
+*.sdf
+*.suo
+*.xcodeproj/
+*.xcworkspace/
+
+# ========== 缓存和临时文件 ==========
+# 引擎和编辑器缓存
+*.autosave
+*.ide
+*.pid
+*.lock
+Thumbs.db
+
+# ========== 平台特定文件 ==========
+# Windows
+[Dd]esktop.ini
+*.log
+*.tlog
+
+# macOS
+.DS_Store
+*.dSYM
+
+# Linux
+*~
+
+# ========== 构建输出 ==========
+# 打包输出
+Builds/
+Packages/
+Dist/
+
+# ========== 插件和第三方库 ==========
+# 插件中间文件
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# ========== 版本控制元数据 ==========
+# 其他版本控制系统
+.svn/
+.vs/
+
+# ========== UE 项目特定 ==========
+# 配置文件（可根据需要调整）
+# *.ini  # 注意：有些配置文件可能需要版本控制
+
+# ========== 日志文件 ==========
+*.log
+*.backup
+*.pid
+*.lock
+
+# ========== 多媒体文件 ==========
+# 原始资源文件（通常不版本化）
+*.psd
+*.tga
+*.fbx
+*.mb
+*.ma
+
+# ========== 开发环境文件 ==========
+# IDE 特定文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========== 打包和分发 ==========
+# 分发包
+*.ipa
+*.apk
+*.exe
+*.dmg
+
+# ========== 测试和性能分析 ==========
+# 性能分析文件
+*.prof
+*.ump
+
+# ========== 自定义规则 ==========
+# 以下是您可以根据项目需求添加的规则
+
+# 忽略特定平台的构建文件
+# iOS
+IOS/
+# Android
+Android/
+
+# 忽略特定的配置文件
+# Content/DontVersionThis/
+
+# ===============================================
+# 重要说明：
+# 1. 某些 .ini 文件可能需要版本控制（如 DefaultEngine.ini）
+# 2. Content/ 目录中的资产通常需要版本控制
+# 3. Source/ 目录中的代码文件需要版本控制
+# ===============================================
+
+# 但保留重要的配置文件
+!.gitignore
+!*.uproject
+!*.uplugin
+
+# 保留重要的目录结构
+!Content/
+!Source/
+!Config/
+
+# 但忽略 Config/ 中的自动生成文件
+Config/*Engine.ini
+Config/*Game.ini
+# 保留默认配置文件模板
+!Config/*Template.ini
+
+# ========== 针对您项目的 Luban 配置 ==========
+# 如果 Luban 生成的文件在特定目录，可以添加
+# Luban/Output/  # 如果生成的文件不需要版本控制
+# Luban/Gen/     # 如果生成的代码需要版本控制，则不要忽略
+
+# ========== PuerTS 相关 ==========
+# TypeScript 编译输出（如果使用实时编译）
+TypeScript/Output/
+JavaScript/  # 如果是编译输出的目录
+
+# 但保留源代码
+!TypeScript/Source/
+/LubanTool/outputCode/Cpp
+/DataTables/check.sh
+UeLubanTs/.vsconfig
+/UeLubanTs/Plugins/Puerts/ThirdParty/v8_9.4.146.24/Inc
+/UeLubanTs/Plugins/Puerts/ThirdParty/v8_9.4.146.24/Lib
